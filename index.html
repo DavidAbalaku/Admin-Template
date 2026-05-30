@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="initial-scale=1, shrink-to-fit=no, width=device-width" name="viewport">
+    <title> Admin Template - Rence Material UI</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net/" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- Rence Material CSS -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/davidabalaku/material@main/dist/css/rence-material.min.css">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-light">
+
+    <div class="d-flex" id="wrapper">
+        <aside id="sidebar-wrapper" class="bg-primary text-white shadow-sm">
+            <div class="sidebar-brand p-4 d-flex align-items-center">
+                <i class="material-icons me-2 fs-4">grid_view</i>
+                <span class="fs-5 fw-bold">Admin Panel</span>
+            </div>
+            <ul class="sidebar-nav list-unstyled px-3">
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link active d-flex align-items-center p-3 rounded-4">
+                        <i class="material-icons me-3">dashboard</i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link d-flex align-items-center p-3 rounded-4">
+                        <i class="material-icons me-3">account_balance_wallet</i>
+                        <span>My Wallet</span>
+                    </a>
+                </li>
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link d-flex align-items-center p-3 rounded-4 justify-content-between">
+                        <div class="d-flex align-items-center">
+                            <i class="material-icons me-3">history</i>
+                            <span>Activity</span>
+                        </div>
+                        <i class="material-icons">expand_more</i>
+                    </a>
+                </li>
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link d-flex align-items-center p-3 rounded-4">
+                        <i class="material-icons me-3">receipt_long</i>
+                        <span>Invoices</span>
+                    </a>
+                </li>
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link d-flex align-items-center p-3 rounded-4 justify-content-between">
+                        <div class="d-flex align-items-center">
+                            <i class="material-icons me-3">forum</i>
+                            <span>Inbox</span>
+                        </div>
+                        <span class="badge bg-white text-primary rounded-circle">5</span>
+                    </a>
+                </li>
+                <li class="nav-item mb-4">
+                    <a href="#" class="nav-link d-flex align-items-center p-3 rounded-4">
+                        <i class="material-icons me-3">analytics</i>
+                        <span>Analytics</span>
+                    </a>
+                </li>
+
+                <div class="mt-auto pt-5">
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link d-flex align-items-center p-3 rounded-4">
+                            <i class="material-icons me-3">help_outline</i>
+                            <span>Get Help</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link d-flex align-items-center p-3 rounded-4">
+                            <i class="material-icons me-3">settings</i>
+                            <span>Settings</span>
+                        </a>
+                    </li>
+                </div>
+            </ul>
+        </aside>
+
+        <!-- Page Content -->
+        <main id="page-content-wrapper" class="flex-grow-1">
+            <!-- Navbar -->
+            <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm px-4 py-3 sticky-top">
+                <div class="container-fluid p-0">
+                    <button class="btn btn-icon btn-light rounded-circle me-3 d-lg-none" id="sidebar-toggle">
+                        <i class="material-icons">menu</i>
+                    </button>
+                    <h6 class="m-0 fw-bold d-none d-sm-block">System Dashboard</h6>
+                    <div class="ms-auto d-flex align-items-center">
+                        <button class="btn btn-icon bg-white shadow-sm rounded-circle me-3">
+                            <i class="material-icons">search</i>
+                        </button>
+                        <button class="btn btn-icon bg-white shadow-sm rounded-circle me-3">
+                            <i class="material-icons">notifications_none</i>
+                        </button>
+                        <div class="dropdown">
+                            <button class="btn bg-white shadow-sm rounded-pill d-flex align-items-center p-1 pe-2"
+                                type="button" data-bs-toggle="dropdown">
+                                <img src="https://ui-avatars.com/api/?name=David+Abalaku&background=random" alt="User"
+                                    class="rounded-circle me-2" width="28">
+                                <span class="small me-1" style="font-size: 0.75rem;">Davide Abalaku</span>
+                                <i class="material-icons small fs-6">expand_more</i>
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end border-0 shadow-lg p-2 rounded-4">
+                                <li><a class="dropdown-item rounded-3" href="#">Profile</a></li>
+                                <li><a class="dropdown-item rounded-3" href="#">Settings</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item rounded-3 text-danger" href="#">Logout</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="container-fluid px-4 main-content">
+                <div class="row g-4 mb-4">
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm rounded-4 metric-card h-100">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="text-secondary small fw-medium">Active Users</span>
+                                <i class="material-icons text-secondary fs-6">group</i>
+                            </div>
+                            <h5 class="fw-bold mb-1">12.5k</h5>
+                            <div class="d-flex align-items-center text-success small">
+                                <i class="material-icons small me-1">trending_up</i>
+                                <span>+15% from world</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm rounded-4 metric-card h-100">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="text-secondary small fw-medium">Monthly Orders</span>
+                                <i class="material-icons text-secondary fs-6">shopping_bag</i>
+                            </div>
+                            <h5 class="fw-bold mb-1">2,456</h5>
+                            <div class="d-flex align-items-center text-success small">
+                                <i class="material-icons small me-1">trending_up</i>
+                                <span>8.2% vs Last month</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm rounded-4 metric-card h-100">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="text-secondary small fw-medium">Server Load</span>
+                                <i class="material-icons text-secondary fs-6">dns</i>
+                            </div>
+                            <h5 class="fw-bold mb-1">42%</h5>
+                            <div class="d-flex align-items-center text-danger small">
+                                <i class="material-icons small me-1">trending_down</i>
+                                <span>-2.1% (Stable)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Activities Column (8-col) -->
+                    <div class="col-lg-8">
+                        <div class="card border-0 shadow-sm rounded-5 p-4 overflow-hidden h-100">
+                            <div
+                                class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4 px-2 gap-3">
+                                <h5 class="fw-bold m-0 text-nowrap">Recent Activities</h5>
+                                <div
+                                    class="d-flex align-items-center gap-2 flex-grow-1 justify-content-md-end flex-nowrap">
+                                    <div class="input-group input-group-sm" style="max-width: 160px;">
+                                        <span class="input-group-text bg-light border-0"><i
+                                                class="material-icons fs-6">search</i></span>
+                                        <input type="text" class="form-control bg-light border-0"
+                                            placeholder="Filter...">
+                                    </div>
+                                    <button
+                                        class="btn btn-primary btn-sm rounded-pill px-3 d-flex align-items-center text-nowrap">
+                                        <i class="material-icons small me-1">add</i>
+                                        <span class="small">Add Task</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="table-responsive">
+                                <table class="table table-hover align-middle mb-0">
+                                    <thead class="bg-light">
+                                        <tr>
+                                            <th class="border-0 px-4 py-3 text-secondary small">Activity Name</th>
+                                            <th class="border-0 px-4 py-3 text-secondary small text-end">Time</th>
+                                            <th class="border-0 px-4 py-3 text-secondary small text-center">Status</th>
+                                            <th class="border-0 px-4 py-3 text-secondary small text-center">Action</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td class="border-0 px-4 py-3">
+                                                <div class="d-flex align-items-center">
+                                                    <div class="bg-warning-subtle text-warning p-2 rounded-3 me-3">
+                                                        <i class="material-icons">fitness_center</i>
+                                                    </div>
+                                                    <div>
+                                                        <p class="mb-0 fw-bold small">Gym Check-in</p>
+                                                        <p class="mb-0 text-secondary" style="font-size: 10px;">User:
+                                                            Leo D.</p>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                            <td class="border-0 px-4 py-3 text-secondary small text-end">2m ago</td>
+                                            <td class="border-0 px-4 py-3 text-center">
+                                                <span class="badge badge-soft-warning rounded-pill px-3">Pending</span>
+                                            </td>
+                                            <td class="border-0 px-4 py-3 text-center">
+                                                <div class="d-flex justify-content-center gap-1">
+                                                    <button
+                                                        class="btn btn-icon btn-light btn-sm rounded-circle shadow-none border"
+                                                        title="Edit" style="width: 28px; height: 28px;">
+                                                        <i class="material-icons fs-6 text-primary"
+                                                            style="font-size: 14px !important;">edit</i>
+                                                    </button>
+                                                    <button
+                                                        class="btn btn-icon btn-light btn-sm rounded-circle shadow-none border"
+                                                        title="Delete" style="width: 28px; height: 28px;">
+                                                        <i class="material-icons fs-6 text-danger"
+                                                            style="font-size: 14px !important;">delete_outline</i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td class="border-0 px-4 py-3">
+                                                <div class="d-flex align-items-center">
+                                                    <div class="bg-success-subtle text-success p-2 rounded-3 me-3">
+                                                        <i class="material-icons">account_balance</i>
+                                                    </div>
+                                                    <div>
+                                                        <p class="mb-0 fw-bold small">Server Update</p>
+                                                        <p class="mb-0 text-secondary" style="font-size: 10px;">Node:
+                                                            US-East</p>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                            <td class="border-0 px-4 py-3 text-secondary small text-end">15m ago</td>
+                                            <td class="border-0 px-4 py-3 text-center">
+                                                <span class="badge badge-soft-success rounded-pill px-3">Success</span>
+                                            </td>
+                                            <td class="border-0 px-4 py-3 text-center">
+                                                <div class="d-flex justify-content-center gap-1">
+                                                    <button
+                                                        class="btn btn-icon btn-light btn-sm rounded-circle shadow-none border"
+                                                        title="Edit" style="width: 28px; height: 28px;">
+                                                        <i class="material-icons fs-6 text-primary"
+                                                            style="font-size: 14px !important;">edit</i>
+                                                    </button>
+                                                    <button
+                                                        class="btn btn-icon btn-light btn-sm rounded-circle shadow-none border"
+                                                        title="Delete" style="width: 28px; height: 28px;">
+                                                        <i class="material-icons fs-6 text-danger"
+                                                            style="font-size: 14px !important;">delete_outline</i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td class="border-0 px-4 py-3">
+                                                <div class="d-flex align-items-center">
+                                                    <div class="bg-primary-subtle text-primary p-2 rounded-3 me-3">
+                                                        <i class="material-icons">campaign</i>
+                                                    </div>
+                                                    <div>
+                                                        <p class="mb-0 fw-bold small">Campaign Blast</p>
+                                                        <p class="mb-0 text-secondary" style="font-size: 10px;">ID:
+                                                            #9921</p>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                            <td class="border-0 px-4 py-3 text-secondary small text-end">1h ago</td>
+                                            <td class="border-0 px-4 py-3 text-center">
+                                                <span class="badge badge-soft-danger rounded-pill px-3">Failed</span>
+                                            </td>
+                                            <td class="border-0 px-4 py-3 text-center">
+                                                <div class="d-flex justify-content-center gap-1">
+                                                    <button
+                                                        class="btn btn-icon btn-light btn-sm rounded-circle shadow-none border"
+                                                        title="Edit" style="width: 28px; height: 28px;">
+                                                        <i class="material-icons fs-6 text-primary"
+                                                            style="font-size: 14px !important;">edit</i>
+                                                    </button>
+                                                    <button
+                                                        class="btn btn-icon btn-light btn-sm rounded-circle shadow-none border"
+                                                        title="Delete" style="width: 28px; height: 28px;">
+                                                        <i class="material-icons fs-6 text-danger"
+                                                            style="font-size: 14px !important;">delete_outline</i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Summary Column (4-col) -->
+                    <div class="col-lg-4">
+                        <div
+                            class="card border-0 shadow-sm rounded-5 p-4 mb-4 bg-white h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <h5 class="fw-bold m-0 text-dark">Quick Summary</h5>
+                                    <i class="material-icons text-secondary">more_horiz</i>
+                                </div>
+                                <!-- Static Card Demo -->
+                                <div class="p-4 rounded-5 text-white mb-4 shadow-sm position-relative overflow-hidden"
+                                    style="background: linear-gradient(135deg, #0f172a 0%, #3b82f6 100%); min-height: 160px;">
+                                    <div class="d-flex justify-content-between align-items-start mb-4">
+                                        <div>
+                                            <p class="small mb-0 opacity-75">Admin ID</p>
+                                            <h6 class="fw-bold mb-0">System Controller</h6>
+                                        </div>
+                                        <i class="material-icons opacity-75">security</i>
+                                    </div>
+                                    <div class="mb-0">
+                                        <p class="small mb-0 opacity-75">Pending Reviews</p>
+                                        <h2 class="fw-bold mb-0">128</h2>
+                                    </div>
+                                    <div class="position-absolute bottom-0 end-0 p-3 opacity-10">
+                                        <i class="material-icons" style="font-size: 80px;">admin_panel_settings</i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="usage-stats">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <span class="small text-secondary fw-medium">Site Bandwidth</span>
+                                    <span class="small text-primary fw-bold">82%</span>
+                                </div>
+                                <div class="progress rounded-pill mb-4" style="height: 6px;">
+                                    <div class="progress-bar bg-primary" role="progressbar" style="width: 82%;"></div>
+                                </div>
+                                <!-- Quick Action Grid -->
+                                <div class="row g-2">
+                                    <div class="col-6">
+                                        <button
+                                            class="btn btn-light w-100 rounded-4 p-3 d-flex flex-column align-items-center border">
+                                            <i class="material-icons mb-1 text-primary">analytics</i>
+                                            <span style="font-size: 10px;">Report</span>
+                                        </button>
+                                    </div>
+                                    <div class="col-6">
+                                        <button
+                                            class="btn btn-light w-100 rounded-4 p-3 d-flex flex-column align-items-center border">
+                                            <i class="material-icons mb-1 text-success">sync</i>
+                                            <span style="font-size: 10px;">Sync</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Stats Row -->
+                <div class="row g-4 mt-2">
+                    <div class="col-lg-12">
+                        <div class="card border-0 shadow-sm rounded-5 p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-4">
+                                <h5 class="fw-bold m-0 text-dark">System Infrastructure</h5>
+                                <i class="material-icons text-secondary">more_horiz</i>
+                            </div>
+                            <div class="row align-items-center">
+                                <div class="col-md-6 mb-4 mb-md-0">
+                                    <p class="text-secondary small mb-1">Infrastructure Load</p>
+                                    <h5 class="fw-bold mb-3 text-primary">Balanced Performance</h5>
+                                    <div class="progress-stacked" style="height: 10px;">
+                                        <div class="progress" role="progressbar" style="width: 40%">
+                                            <div class="progress-bar bg-primary"></div>
+                                        </div>
+                                        <div class="progress" role="progressbar" style="width: 25%">
+                                            <div class="progress-bar bg-info"></div>
+                                        </div>
+                                        <div class="progress" role="progressbar" style="width: 20%">
+                                            <div class="progress-bar bg-warning"></div>
+                                        </div>
+                                        <div class="progress" role="progressbar" style="width: 15%">
+                                            <div class="progress-bar bg-danger"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="d-flex flex-wrap gap-4 justify-content-md-end">
+                                        <div class="text-center">
+                                            <p class="small text-secondary mb-0">API Calls</p>
+                                            <h6 class="fw-bold">45.2k</h6>
+                                        </div>
+                                        <div class="text-center border-start ps-4">
+                                            <p class="small text-secondary mb-0">Latency</p>
+                                            <h6 class="fw-bold text-success">24ms</h6>
+                                        </div>
+                                        <div class="text-center border-start ps-4">
+                                            <p class="small text-secondary mb-0">Errors</p>
+                                            <h6 class="fw-bold text-danger">0.02%</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Footer -->
+                <footer class="footer py-4 mt-auto">
+                    <div class="container-fluid">
+                        <div class="row align-items-center justify-content-lg-between">
+                            <div class="col-lg-6 mb-lg-0 mb-4">
+                                <div class="copyright text-center text-sm text-muted text-lg-start">
+                                    © <script>
+                                        document.write(new Date().getFullYear())
+                                    </script>,
+                                    made with <i class="material-icons text-danger fs-6 align-middle">favorite</i> by
+                                    <a href="https://davidabalaku.github.io/material" class="fw-bold text-primary text-decoration-none ms-1" target="_blank">Rence Material UI</a>
+                                    for a better web.
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <ul class="nav nav-footer justify-content-center justify-content-lg-end">
+                                    <li class="nav-item">
+                                        <a href="https://davidabalaku.github.io/material/docs/introduction" class="nav-link text-muted px-3 small" target="_blank">Documentation</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/davidabalaku/material@main/dist/js/rence-material.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
